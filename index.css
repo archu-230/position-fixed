@@ -1,0 +1,14 @@
+.fixed{
+position: fixed;
+top: 50px;
+right: 50px;
+border: 2px solid blueviolet;
+width: 200px;
+background-color: chartreuse;
+
+}
+.position{
+    background-image: url(./tom-and-jerry-cake.jpg);
+    background-size: cover;
+    
+}
